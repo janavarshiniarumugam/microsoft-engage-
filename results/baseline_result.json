@@ -1,0 +1,178 @@
+{
+  "challenge": "#28 \u2013 Engage / Student Developer Programs (Microsoft)",
+  "domain": "Domain 2 \u2013 Software Development & Cloud Technologies",
+  "student_name": "Janavarshini A",
+  "register_number": "7376252Al142",
+  "timestamp": "2026-12-26T18:14:14",
+  "score": 9,
+  "total": 15,
+  "percentage": 60.0,
+  "readiness": "Moderate baseline readiness",
+  "section_breakdown": {
+    "Variables, Data Types & Input/Output": {
+      "correct": 3,
+      "total": 3
+    },
+    "Conditions and Loops": {
+      "correct": 1,
+      "total": 3
+    },
+    "Logical Thinking": {
+      "correct": 2,
+      "total": 3
+    },
+    "Problem-Solving Fundamentals": {
+      "correct": 2,
+      "total": 3
+    },
+    "Debugging Fundamentals": {
+      "correct": 1,
+      "total": 3
+    }
+  },
+  "answers": [
+    {
+      "id": "Q1",
+      "section": "Variables, Data Types & Input/Output",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q2",
+      "section": "Variables, Data Types & Input/Output",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q3",
+      "section": "Variables, Data Types & Input/Output",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q4",
+      "section": "Conditions and Loops",
+      "chosen": "D",
+      "correct": "B",
+      "is_correct": false
+    },
+    {
+      "id": "Q5",
+      "section": "Conditions and Loops",
+      "chosen": "D",
+      "correct": "A",
+      "is_correct": false
+    },
+    {
+      "id": "Q6",
+      "section": "Conditions and Loops",
+      "chosen": "C",
+      "correct": "C",
+      "is_correct": true
+    },
+    {
+      "id": "Q7",
+      "section": "Logical Thinking",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q8",
+      "section": "Logical Thinking",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q9",
+      "section": "Logical Thinking",
+      "chosen": "A",
+      "correct": "B",
+      "is_correct": false
+    },
+    {
+      "id": "Q10",
+      "section": "Problem-Solving Fundamentals",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q11",
+      "section": "Problem-Solving Fundamentals",
+      "chosen": "A",
+      "correct": "A",
+      "is_correct": true
+    },
+    {
+      "id": "Q12",
+      "section": "Problem-Solving Fundamentals",
+      "chosen": "D",
+      "correct": "B",
+      "is_correct": false
+    },
+    {
+      "id": "Q13",
+      "section": "Debugging Fundamentals",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q14",
+      "section": "Debugging Fundamentals",
+      "chosen": "B",
+      "correct": "A",
+      "is_correct": false
+    },
+    {
+      "id": "Q15",
+      "section": "Debugging Fundamentals",
+      "chosen": "C",
+      "correct": "B",
+      "is_correct": false
+    }
+  ],
+  "review_notes": [
+    {
+      "id": "Q4",
+      "chosen": "D",
+      "correct": "B",
+      "note": "The `else` block runs as the fallback when no `if`/`elif` condition is True."
+    },
+    {
+      "id": "Q5",
+      "chosen": "D",
+      "correct": "A",
+      "note": "A `while` loop repeats until a condition becomes False."
+    },
+    {
+      "id": "Q9",
+      "chosen": "A",
+      "correct": "B",
+      "note": "1900 is divisible by 100 but NOT by 400, so it is NOT a leap year."
+    },
+    {
+      "id": "Q12",
+      "chosen": "D",
+      "correct": "B",
+      "note": "0 sits right on the boundary between positive and negative numbers."
+    },
+    {
+      "id": "Q14",
+      "chosen": "B",
+      "correct": "A",
+      "note": "Because `count` never changes, `count < 5` stays True forever (infinite loop)."
+    },
+    {
+      "id": "Q15",
+      "chosen": "C",
+      "correct": "B",
+      "note": "The traceback tells you the exact error type and line number where it happened."
+    }
+  ]
+}
